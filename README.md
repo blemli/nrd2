@@ -70,7 +70,9 @@ For detailed instructions, troubleshooting, and management commands, see the [Se
 - Automatically detects all secured Laravel Herd sites
 - Runs Vite dev servers in the background
 - Cross-platform service support (macOS, Linux, Windows)
-- Auto-restart on failure
+- Auto-restart on failure, with increasing delays (up to 5 minutes) for sites that keep crashing
+- Picks up newly secured Herd sites within a minute and stops removed ones, no restart needed
+- Sites without a `package.json` (or whose directory is gone) are skipped until that changes
 - Easy installation and management scripts
 
 ## Requirements

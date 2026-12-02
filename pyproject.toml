@@ -1,6 +1,6 @@
 [project]
 name = "nrd"
-version = "0.0.13"
+version = "0.0.14"
 authors = [
   { name="Problemli GmbH", email="info@problem.li" },
 ]
